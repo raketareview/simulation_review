@@ -9,7 +9,7 @@ https://github.com/hi-iamdeveloper/Simulation
 1. Нет паузы/пуск во время работы. Хотя это требование есть в ТЗ.
 
 2. Ок, текстовый рендерер. Но ху ис ху?  
-G (grass) есть, а P (predator) - нет:
+G (grass) есть, а P (predator) - нет:  
 ![pic](https://github.com/raketareview/simulation_review/blob/master/content/resources/rev-sim181/img0.png) 
 
 ## ХОРОШО
