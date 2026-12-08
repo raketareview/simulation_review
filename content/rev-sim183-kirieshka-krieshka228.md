@@ -611,7 +611,7 @@ public Simulation() {
 //ПРАВИЛЬНО:
 public Simulation(WorldMap worldMap, ...) {
   this.worldMap = worldMap;  <-- Заранее не знает размеры карты, поэтому принимает её в конструктор
-  renderer = new Renderer(worldMap);  <-- Знает всё для создания рендерера, поэтому создает его сам согласно GRASP Creator 
+  this.renderer = new Renderer(worldMap);  <-- Знает всё для создания рендерера, поэтому создает его сам согласно GRASP Creator 
   //...
 }
 ```
@@ -771,6 +771,7 @@ public class MainWithThreads {
     manager.start(); //симуляция с потоками и командами пауза/пуск
   }
 }
+```
 
 - Стрела
 ```java
