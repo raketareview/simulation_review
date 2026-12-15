@@ -692,12 +692,12 @@ for (int rowValue = 0; rowValue < gameMap.getRow(); rowValue++) {
 //ПРАВИЛЬНО:
 for (int row = 0; row < gameMap.getHeight(); row++) {
   for (int column = 0; column < gameMap.getWidth(); column++) {
-    Coordinates gameMapPosition = new Coordinates(row, column);
+    Coordinates coordinates = new Coordinates(row, column);
 ```
 
 **17. class GameMapFactory**
 
-- Мотивация.
+- Полтергейст.
 
 Фабрики вводят тогда, когда объект нужно создавать по какой-то сложной логике.  
 Эта фабрика просто повторяет работу конструктора объекта, который создает.  
