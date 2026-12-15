@@ -391,7 +391,7 @@ public class House {
 ```
 
 Ещё один допустимый здесь способ - просто перенести константы из `EntitySettings` в те классы, где эти константы используются.  
-Например: `HEALTH` → `class Creature`, `FOX_SPEED` → `class Fox`.
+Например: `HEALTH` → `class Creature`, `FOX_SPEED` → `class Fox`. 
 
 - Нарушение единой ответственности метода.
 
