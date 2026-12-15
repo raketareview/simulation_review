@@ -596,9 +596,17 @@ public class SpawnAction extends Action {
 
 Использование:
 ```java
-SpawnAction tigerSpawnAction = new SpawnAction((c) -> new Tiger(c), TIGER_COUNT);
+SpawnAction treeSpawnAction = new SpawnAction((c) -> new Tree(), TREE_COUNT);
 SpawnAction birdSpawnAction = new SpawnAction((c) -> new Bird(c), BIRD_COUNT);
-tigerSpawnAction.execute(карта); 
+treeSpawnAction.execute(карта); 
+birdSpawnAction.execute(карта);
+```
+
+Если с фабрикой, то:
+```java
+SpawnAction treeSpawnAction = new SpawnAction((c) -> entityFactory.get(Tree.class, c), TREE_COUNT);
+SpawnAction birdSpawnAction = new SpawnAction((c) -> entityFactory.get(Bird.class, c), BIRD_COUNT);
+treeSpawnAction.execute(карта); 
 birdSpawnAction.execute(карта);
 ```
 
