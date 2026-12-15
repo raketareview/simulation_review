@@ -935,7 +935,7 @@ public class GameMapRenderer {
 }
 
 public interface SpriteProvider {
-  String get(Entity Entity);    
+  String get(Entity entity);    
 }
 
 public class EmojiSpriteProvider implements SpriteProvider {
@@ -944,7 +944,7 @@ public class EmojiSpriteProvider implements SpriteProvider {
 }
 ```
 Тоже три класса/интерфейса, как у тебя, тот же функционал.  
-Но появляется точка расширения - не изменяя код остальных классов, можно добавлять в проект новые реализации: `TextSpriteProvider`, `ColorTextSpriteProvider` etc.  
+Но появляется точка расширения - не изменяя код остальных классов, можно добавлять в проект новые реализации, например `TextSpriteProvider`.  
 И тогда такое разделение ответственности рендереринга на несколько классов/интерфейсов становится оправданным.
 
 ## ВЫВОД
